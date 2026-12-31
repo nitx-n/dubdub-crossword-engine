@@ -1,0 +1,114 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-23",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "changes": [
+      "Lowered clue_difficulty 0.65 -> 0.53 (avg 4.33 < 5.0)",
+      "Boosted sports weight 1.0 -> 1.2 (sports_fan solved 4)",
+      "Boosted entertainment weight 1.0 -> 1.2 (entertainment_fan solved 4)"
+    ],
+    "policy_after": {
+      "clue_difficulty": 0.53,
+      "topic_weights": {
+        "sports": 1.2,
+        "entertainment": 1.2,
+        "current_affairs": 1.0,
+        "other": 0.4
+      }
+    }
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-24",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 3,
+      "current_affairs_fan": 4
+    },
+    "changes": [
+      "Lowered clue_difficulty 0.53 -> 0.41 (avg 3.67 < 5.0)",
+      "Boosted sports weight 1.2 -> 1.4 (sports_fan solved 4)",
+      "Boosted entertainment weight 1.2 -> 1.4 (entertainment_fan solved 3)",
+      "Boosted current_affairs weight 1.0 -> 1.2 (current_affairs_fan solved 4)"
+    ],
+    "policy_after": {
+      "clue_difficulty": 0.41,
+      "topic_weights": {
+        "sports": 1.4,
+        "entertainment": 1.4,
+        "current_affairs": 1.2,
+        "other": 0.4
+      }
+    }
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-25",
+    "scores": {
+      "sports_fan": 4,
+      "entertainment_fan": 4,
+      "current_affairs_fan": 5
+    },
+    "changes": [
+      "Lowered clue_difficulty 0.41 -> 0.29 (avg 4.33 < 5.0)",
+      "Boosted sports weight 1.4 -> 1.6 (sports_fan solved 4)",
+      "Boosted entertainment weight 1.4 -> 1.6 (entertainment_fan solved 4)"
+    ],
+    "policy_after": {
+      "clue_difficulty": 0.29,
+      "topic_weights": {
+        "sports": 1.6,
+        "entertainment": 1.6,
+        "current_affairs": 1.2,
+        "other": 0.4
+      }
+    }
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-26",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "changes": [
+      "Kept clue_difficulty at 0.29 (avg 6.00 on target)"
+    ],
+    "policy_after": {
+      "clue_difficulty": 0.29,
+      "topic_weights": {
+        "sports": 1.6,
+        "entertainment": 1.6,
+        "current_affairs": 1.2,
+        "other": 0.4
+      }
+    }
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-27",
+    "scores": {
+      "sports_fan": 6,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 6
+    },
+    "changes": [
+      "Kept clue_difficulty at 0.29 (avg 6.00 on target)"
+    ],
+    "policy_after": {
+      "clue_difficulty": 0.29,
+      "topic_weights": {
+        "sports": 1.6,
+        "entertainment": 1.6,
+        "current_affairs": 1.2,
+        "other": 0.4
+      }
+    }
+  }
+]

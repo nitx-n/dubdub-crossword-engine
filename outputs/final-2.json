@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-29",
+  "grid": [
+    "##LESSONS",
+    "#B##E####",
+    "#U##A##E#",
+    "#S##F##V#",
+    "ZIMBABWE#",
+    "#N##R##R#",
+    "REVIEW#T#",
+    "#S##R##O#",
+    "ESPN#KING"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "LESSONS",
+      "clue": "___ from a science project that should have been (other)",
+      "topic": "other",
+      "source": {
+        "title": "Lessons from a science project that should have been",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQkhVVGtNZWNkSmc1SkU1RFhzdG8tUlNmdXQzZmZBOURIdmhHN3VEQWdhR2I2Ny0yY1VoLVRST3QtWWxtbFJ5eGpoRWxVVjF3U19iS2N5UFZXaklVNDJYVm0za1pKWHlyM0dISzFEN05GOTNQT2RicmVMSEJzV0ZZeDdLN3pZSS1LQm1FYkQ4RVZTVFpaTkVlNzhYeDZLblRLTmZiSmxocmF0MG5NajFyWjVZcF9sWTRDS1ZnalM2U1hQZGfSAcoBQVVfeXFMT3VKTnRBbkF4VTk2VGlLQW5BYUZ2S1YtRkJVbXZzRzNLWlk4VnlEeUg5TEgzb1NSR2w5a3N1c05hOE1obTFveDF2ejRabTdWaFo5R0JKamplM1pMTTEwZ0RWcE0tRndJLUVUbUppNkQwd3BlMXFjVmVaMWIwaEtrMWtPMXlwM0NDUTRoZkd4cDNuM1pDVDQxWndXdG1LeGtsLTZvTHYwelp5dzlIOVJacW9LMENBUXVldUdQa3Nmczc3ZktZaDVhdmRyZw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "SEAFARER",
+      "clue": "India highlights ___ safety, Global South concerns at UN in 2026 (current affairs)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "India highlights seafarer safety, Global South concerns at UN in 2026",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNc3pXeU4zMHRwMEZFQktBSUFVN1RRVmNYaldmNVgtVlNMR3VzYk5CWGlwU0VsNG5WNThPbDVESGhoakM2Wk4zb0drd0xGRzh1cEJqTmFDY0hYcHBNNUFlTGotOWpLN3g5SURDbjRuM3VMTzFpYTI0d2xGZnl0Q2I1ZThqT1VuSkFoTEtzamhJUnlHZmZaZGthVnpsZVNpb2QwdHZ3ckp5MXAwNERiOWR1a1NEdUNZOHZyWnhzTE9PNTIxVWp5dm02REtn0gHQAUFVX3lxTFAwM3lraVViRU13RkYwUUoyRER4NGNzNEhOcDZsSnZLRkhXTzNDXzd5VGJscGE5Z0RoY09IaFVVTG9NOXlUOWVJWnFKTml1cnVEVlpSd0xpdnBjVEsxYnZqUVQyaHZOcHhralFpTzl2cjFIbU40YnJZZnozZThZbTRIMzJfVWJDbVF5TTFVVUFwZkY2RS16bGtlUkF4Ylp5bUJYR0Z5LXNKZ3d5emhwQ3hSMWNDV0ptcXYxVnJzak1vMkVLRmt4RlU3M3d6Qmh5WVo?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "BUSINESS",
+      "clue": "Why India\u2019s ___ Dynasties Are Fighting in Court (current affairs)",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Why India\u2019s Business Dynasties Are Fighting in Court",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOY2dPc3haR0VRQTZBczVseXZIMjIzU1VIZ0VoOEd6UnZxd3Z6XzFHZVRneVJ6bEFWRzlTU3pUeW50R0VWUUNQN25TckRFWEU5NEZEX3dWcWZhZVVBeFBhMjFCY1IyYUxHOXRBazJkRE1Qdm9jOTF1Sk14UHZ0WUpVUkM2cEZZMm4xdHRhRnRZOW5KVkZubDMtUzljREdjLXlsSHEzWFZncw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "EVERTON",
+      "clue": "___ 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point (sports)",
+      "topic": "sports",
+      "source": {
+        "title": "Everton 0-0 Man City: Geronimo Rulli justifies replacing Gianluigi Donnarumma as saves earn a point",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNLVJkRFFkTFdHSXdiVW9wOU9MTHBJN2ROLW05WEIwZUFDVXN1OFlOLXlBbXpUTFhVX0M5VzcwNDM1eFNrdEhxYWt2ajFHMVJvRXR1WF9OSy1uTGhVMExMeEFlbmx0NFBieEpmLWc2NUsyRGhMQXBzRHBPN0Nsd1F0V2c0MVI3QlBtSFhRTlFvRzZXSzVsV1BSTUxBUVZJeTlSN1IxWkg3Q3A1cWh4Zmlob3RSaFdtX2pVaEZGYjh2S3hlajF5UW1XUm9IcERhdkw1UlpOVTBhenEyUngxTnhHdw?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ZIMBABWE",
+      "clue": "___ cricket team arrives for ODI series against India (sports)",
+      "topic": "sports",
+      "source": {
+        "title": "Zimbabwe cricket team arrives for ODI series against India",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZ1E3NnVMakdzYTBDQXlZS09peEJZOFRiRFJtaExYdmVuUm4tdndhQzlpTnFLOHh5RTVzbjVHVXRUWGc5TlhKRW5WTXJOVFBmZEtBRVVJWDJRN0pTb0RJeTNoUVA1djYySkQ3N1hZRGJBc1VNdkk1TEFHSFp0dlB2ZTh1NURKMWY2b2FxTnIzREdLLVE?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "REVIEW",
+      "clue": "A ___ of Northern Ireland's weather 2026 (other)",
+      "topic": "other",
+      "source": {
+        "title": "A review of Northern Ireland's weather 2026",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5LWDl6TUZSMExpSkpxbFhISDYtUjVuZ19yYkNKQjVpTXpDT2VkUVMzeXZfcTllLVNJOHctLUZLUlFtMVhfWEQydXZadkY5ZXBNb2FsVVpybGRmbzQ?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "ESPN",
+      "clue": "___'s 12 wishes for African football in 2027 (A drama-free AFCON, perhaps?!) (sports)",
+      "topic": "sports",
+      "source": {
+        "title": "ESPN's 12 wishes for African football in 2027 (A drama-free AFCON, perhaps?!)",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSDN4T3kzU2g5RG4yS2N1YTJNWE9ESnliNlhyMk81VXdTT0xnLWJLZ20xZzAtbGxrblZNTGtwR0MtMG1aM0xOVFRVbllHOWE4VFJ2eVU1VnZaRDRUd00yRmx1ZDk2VlR6TWV6czJYcFA3Y1V0TUZFbW9Sa0x5cDBYVFVwa3QyMGEyMlpnWUpyZUlTNXh2NjJuV0J4eHNDRFk?oc=5",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 6,
+      "answer": "KING",
+      "clue": "___ worldwide box office collection day 7: Shah Rukh Khan film finally crosses \u20b9400 crore, beats Happy New Yea",
+      "topic": "entertainment",
+      "source": {
+        "title": "King worldwide box office collection day 7: Shah Rukh Khan film finally crosses \u20b9400 crore, beats Happy New Year lifetime but lags 40% behind Jawan | Bollywood",
+        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPTlh1eXVaN0pWWGNXUXNDcWNoaW5XeENGSXRrcmRtLTNIakluejBUazl4S0ItVW9sQVVfbEtQeDQ5S3hSZ1R4MHExZm9nS0VNelk4dWRMOHhoaUhWeVMtYUpBNjRfMWRsNWExVl9KU1NFNl9NSUk5dkpENU9QdFdvd1hSTG1oT3p3SGdieklqN2FFNzdSOC04MnB3S1A3Nk5BU3RGZldNVnJiMklfVGoweUdqWWxkM2pmOTBZdS1ZLXFfeWhQN3RFYVN1ZURaekR6cElTOXNXVF9HWkIxeXlOdWI4Tk1oc00tOXUxWHFlLThQazVCZlZCWjg5TWlxYS1CNVVfMDItVDZKS1p3QWZKNGtGdlQ4ck5kdG9valNVZzhtVGlVSmRzcTBVd011VUJnLWd2azc0MUx4SS1vOVlVbdIBxgJBVV95cUxPX1ZSV252aEEwNC1wck9jYmZXY1ctMV84RHllVVlPclBocERJLUdma3BJRUxEbThwZHVDYUpkb0xqWHk5SkhsSFlQaUl0bmEtazhLUmVfUUtsQjYzY0hfeVBnOGs5YmJuV2NhOUl3MXpXMG56d2hvUEtiejJwejRQT2paV2ZoZ3ZSSGdidTZUcTdBeFhCTlA1bUU0Smo1Wk5McXk4NTJzdXU3ZzJzR25wd2hZMWEyWl9GZTFwUVZXeHFERUhjT0xPek1LQldWb0JmbDg1UW1NaTdwZ25Ec2hVRENjVjlOa2RMMDFBVEZtN1BfZ3lPNGY0bjJ0U1Vic0dISk8xY0Jsa2dyMmw1NHVmckZ3WGpvQmdKX19TeFVwX0NMTVNWUWhQdERTcjg2SDBVWXM3RjdHQ3VtN2lfZEJYckJCUEg5UQ?oc=5",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "7A",
+          "guess": "ESPN"
+        },
+        {
+          "word": "1A",
+          "guess": "LESSONS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "8A",
+          "guess": "KING"
+        },
+        {
+          "word": "1A",
+          "guess": "LESSONS"
+        },
+        {
+          "word": "2D",
+          "guess": "SEAFARER"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": "ZIMBABWE"
+        },
+        {
+          "word": "6A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "SEAFARER"
+        },
+        {
+          "word": "3D",
+          "guess": "BUSINESS"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6A",
+          "guess": "REVIEW"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": "KING"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 5
+    }
+  ]
+}
